@@ -1,0 +1,4 @@
+bus_id,name,type,base_kv
+1,Gen 1,slack,13.8
+2,Gen 2,pv,13.8
+3,Load,pq,13.8

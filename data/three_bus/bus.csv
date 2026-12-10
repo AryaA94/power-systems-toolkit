@@ -1,0 +1,4 @@
+bus_id,name,type,base_kv,vm_pu,va_deg,gs_mw,bs_mvar,vmin_pu,vmax_pu
+1,Slack,slack,0,1.05,0,0,0,0.94,1.06
+2,Load 2,pq,0,1,0,0,0,0.94,1.06
+3,Load 3,pq,0,1,0,0,0,0.94,1.06

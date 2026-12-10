@@ -1,0 +1,2 @@
+bus_id,p_mw,q_mvar,vset_pu,qmin_mvar,qmax_mvar,mbase_mva,in_service
+1,0,0,1.05,-9999,9999,100,1
