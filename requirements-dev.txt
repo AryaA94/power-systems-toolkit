@@ -1,0 +1,7 @@
+# Test and validation dependencies (pinned). pandapower is used ONLY to
+# cross-check results; the solver itself never imports it.
+-r requirements.txt
+pytest==9.2.0
+pandapower==3.5.6
+pandas==2.3.3
+scipy==1.18.1
